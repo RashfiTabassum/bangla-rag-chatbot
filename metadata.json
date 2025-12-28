@@ -1,0 +1,7 @@
+{
+  "name": "Bangla AI Sahayak (বাংলা এআই সহায়ক)",
+  "description": "An intelligent Bangla chatbot offering expert advice on Education, Health, Travel, Technology, and Sports using RAG and voice features.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
